@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+    "outDir": "dist",
+    "rootDir": "src",
+    "composite": true, // делает проект референсируемым (обязательно для TS references)
+    "declaration": true, // генерирует .d.ts (типы для других проектов)
+    "declarationMap": true
+  },
+  "include": ["src"],
+  "extends": "../../tsconfig.base.json"
+}

@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "baseUrl": ".",
+    "paths": {
+      "@repo/shared": ["packages/shared/src"] // apps/web/tsconfig.json + packages/shared/tsconfig.json делают extend конфига
+    }
+  }
+}

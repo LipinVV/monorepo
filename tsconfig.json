@@ -1,0 +1,7 @@
+{
+  "files": [], // — не компилируем ничего напрямую
+  "references": [
+    { "path": "./packages/shared" },
+    { "path": "./apps/web" }
+  ]
+}
